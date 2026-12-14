@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ef">
+  <meta name="description" content="Portfolio of Shivakumar Thuppala — AI Data Engineer building GenAI, RAG, and governed data solutions for regulated industries.">
+  <title>Shivakumar Thuppala — AI Data Engineer</title>
+  <style>
+    :root{--paper:#f6f4ef;--ink:#172321;--muted:#5f6d68;--line:#d9ded7;--green:#174b3b;--lime:#d1ed84;--orange:#ef8354;--white:#fffefa;--serif:Georgia,"Times New Roman",serif;--sans:Inter,"Segoe UI",Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.55}a{color:inherit}button,a{-webkit-tap-highlight-color:transparent}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}.eyebrow{font-size:.72rem;letter-spacing:.17em;text-transform:uppercase;font-weight:700;color:var(--green)}.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:750;letter-spacing:-.04em;text-decoration:none;font-size:1.02rem}.brand span{color:var(--green)}nav{display:flex;gap:28px;align-items:center}nav a{text-decoration:none;color:var(--muted);font-size:.83rem;font-weight:600}nav a:hover{color:var(--green)}.nav-cta{border:1px solid var(--ink);padding:9px 14px;color:var(--ink);border-radius:2px}
+    .hero{padding:94px 0 84px;display:grid;grid-template-columns:1.35fr .65fr;gap:60px;align-items:center}.hero h1{font:500 clamp(3.4rem,7.8vw,6.7rem)/.98 var(--serif);letter-spacing:-.065em;margin:20px 0 26px;max-width:800px}.hero h1 em{font-weight:400;color:var(--green)}.hero-copy{font-size:1.08rem;max-width:630px;color:#46534e}.hero-actions{display:flex;gap:13px;margin-top:32px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 18px;text-decoration:none;font-weight:650;font-size:.85rem;border:1px solid var(--ink);transition:.2s}.btn-primary{background:var(--green);color:white;border-color:var(--green)}.btn-primary:hover{background:#0d372a}.btn-plain:hover{background:#e9e8e0}.hero-card{display:flex;align-items:center;justify-content:center;min-height:0;padding:0;overflow:visible}.portrait{display:block;width:min(100%,360px);aspect-ratio:1;object-fit:contain;border-radius:50%;filter:drop-shadow(0 14px 22px #17232120)}
+    .signal{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding:20px 0}.signal div{padding:5px 22px;border-right:1px solid var(--line)}.signal div:first-child{padding-left:0}.signal div:last-child{border:0}.signal strong{font:1.05rem var(--serif);display:block}.signal span{font-size:.73rem;color:var(--muted)}
+    section{padding:94px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:40px}.section-head h2{font:500 clamp(2.5rem,5vw,4.2rem)/1 var(--serif);letter-spacing:-.055em;margin:12px 0 0}.section-head p{max-width:390px;color:var(--muted);margin:0}.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.work-card{background:var(--white);border:1px solid var(--line);padding:25px 25px 27px;display:flex;flex-direction:column;min-height:440px}.work-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:32px}.work-num{font:italic 1.25rem var(--serif);color:var(--green)}.tag{font-size:.65rem;letter-spacing:.09em;text-transform:uppercase;padding:6px 8px;background:#edf1e9;color:var(--green);font-weight:700}.work-card h3{font:500 1.75rem/1.08 var(--serif);letter-spacing:-.035em;margin:0 0 14px}.work-card .sub{font-size:.76rem;color:var(--muted);font-weight:650;margin-bottom:14px}.work-card p{font-size:.91rem;color:#4d5a55;margin:0 0 20px}.work-card ul{padding-left:17px;margin:0 0 24px;color:#43514b;font-size:.82rem}.work-card li{margin:7px 0}.stack{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);font-size:.7rem;line-height:1.8;color:var(--muted)}.stack b{color:var(--ink);letter-spacing:.08em;text-transform:uppercase;font-size:.62rem;display:block}
+    .about{background:#e8ebe2}.about-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:100px;align-items:start}.about h2{font:500 clamp(2.8rem,5vw,4.5rem)/.98 var(--serif);letter-spacing:-.06em;margin:16px 0}.about-lead{font:1.5rem/1.3 var(--serif);max-width:700px;margin:0 0 22px}.about-copy{color:#4e5c56;max-width:720px}.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}.principle{border-top:1px solid #bbc5b9;padding-top:15px}.principle strong{display:block;font:1.1rem var(--serif);margin-bottom:7px}.principle p{font-size:.8rem;color:#58645f;margin:0}
+    .skills-layout{display:grid;grid-template-columns:.62fr 1.38fr;gap:80px}.skills-layout h2{font:500 clamp(2.6rem,5vw,4.2rem)/.98 var(--serif);letter-spacing:-.055em;margin:15px 0}.skill-groups{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}.skill-group{padding:18px 0;border-top:1px solid var(--line)}.skill-group h3{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin:0 0 11px}.skill-group p{margin:0;font-size:.91rem;color:#46544e;line-height:1.8}
+    .career{background:var(--green);color:#f5f5ec}.career .eyebrow{color:var(--lime)}.career .section-head p{color:#c2d0c8}.career .section-head h2{color:#f7f6ed}.timeline{border-top:1px solid #547567}.role{display:grid;grid-template-columns:.45fr 1.1fr 1.45fr;gap:30px;padding:26px 0;border-bottom:1px solid #547567}.role time{font-size:.78rem;color:#c1d1c8}.role h3{font:1.45rem var(--serif);margin:0 0 5px}.role .company{font-size:.82rem;color:var(--lime);font-weight:650}.role p{margin:0;color:#d3ded7;font-size:.85rem;max-width:520px}.edu{margin-top:55px;display:grid;grid-template-columns:.45fr 1.1fr 1.45fr;gap:30px;padding-top:22px;border-top:1px solid #547567}.edu h3{font:1.2rem var(--serif);margin:0 0 6px}.edu p{color:#d3ded7;font-size:.82rem;margin:0}
+    .contact{padding:96px 0 72px}.contact-box{background:var(--lime);padding:50px 55px;display:flex;align-items:center;justify-content:space-between;gap:35px}.contact-box h2{font:500 clamp(2.5rem,5vw,4.7rem)/.96 var(--serif);letter-spacing:-.06em;margin:12px 0}.contact-box p{color:#405246;max-width:470px}.contact-links{display:flex;flex-direction:column;gap:11px;min-width:220px}.contact-links a{font-weight:700;text-decoration:none;border-bottom:1px solid #80995e;padding:6px 0}.contact-links a:hover{color:var(--green)}footer{padding:20px 0 30px;display:flex;justify-content:space-between;color:var(--muted);font-size:.72rem}.footer-note{color:#78817b}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:38px;padding:70px 0}.hero-card{min-height:0}.work-grid{grid-template-columns:1fr}.work-card{min-height:0}.about-grid,.skills-layout{grid-template-columns:1fr;gap:35px}.role,.edu{grid-template-columns:.5fr 1fr;gap:12px 25px}.role p,.edu p{grid-column:2}.contact-box{align-items:flex-start;flex-direction:column}.contact-links{width:100%}}
+    @media(max-width:560px){.wrap{width:min(100% - 32px,1160px)}.topbar{height:66px}nav{gap:14px}nav a:not(.nav-cta){display:none}.hero{padding:62px 0 55px}.hero h1{font-size:3.45rem}.signal{grid-template-columns:1fr 1fr;row-gap:17px}.signal div:nth-child(2){border:0}.signal div:nth-child(3){padding-left:0}.section-head{display:block}.section-head p{margin-top:18px}section{padding:68px 0}.principles,.skill-groups{grid-template-columns:1fr}.role,.edu{grid-template-columns:1fr}.role p,.edu p{grid-column:auto}.contact-box{padding:30px 24px}footer{display:block}footer span{display:block;margin:5px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="#top">Shivakumar <span>Thuppala</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Selected work</a><a href="#about">Approach</a><a href="#experience">Experience</a><a class="nav-cta" href="#contact">Let’s connect ↗</a>
+      </nav>
+    </header>
+    <main id="top">
+      <section class="hero" style="padding-top:94px">
+        <div>
+          <div class="eyebrow">AI Data Engineer · GenAI · RAG · Data Platforms</div>
+          <h1>Building AI that earns <em>trust.</em></h1>
+          <p class="hero-copy">I’m Shivakumar Thuppala, an AI Data Engineer with 5+ years of experience turning complex data into dependable AI and analytics solutions for regulated industries.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#work">Explore selected work <span>↘</span></a><a class="btn btn-plain" href="mailto:shivakumar.thuppala.tech@gmail.com">Get in touch <span>↗</span></a></div>
+        </div>
+        <aside class="hero-card" aria-label="Profile photograph">
+          <img class="portrait" src="profile-portrait.png" alt="Portrait of Shivakumar Thuppala">
+        </aside>
+      </section>
+      <div class="signal" aria-label="Profile highlights">
+        <div><strong>5+ years</strong><span>Data engineering experience</span></div>
+        <div><strong>3 industries</strong><span>Insurance · finance · healthcare</span></div>
+        <div><strong>GenAI + RAG</strong><span>Enterprise AI workflows</span></div>
+        <div><strong>AWS · Azure · Databricks</strong><span>Cloud and lakehouse platforms</span></div>
+      </div>
+
+      <section id="work">
+        <div class="section-head"><div><div class="eyebrow">Selected work</div><h2>Applied AI, built<br>for real workflows.</h2></div><p>Representative work across document intelligence, retrieval-augmented generation, and trusted healthcare data foundations.</p></div>
+        <div class="work-grid">
+          <article class="work-card">
+            <div class="work-top"><span class="work-num">01 / AIG</span><span class="tag">Insurance · GenAI</span></div>
+            <h3>Underwriting document intelligence</h3><div class="sub">LLM workflows for unstructured insurance documents</div>
+            <p>Built Generative AI workflows with LLMs and agent patterns to turn underwriting documents into structured information that can be validated for decision support.</p>
+            <ul><li>Designed extraction and validation patterns for unstructured inputs.</li><li>Connected AI workflows to scalable Python, SQL, PySpark, and Databricks pipelines.</li><li>Supported data quality, lineage, monitoring, access controls, and secure delivery.</li></ul>
+            <div class="stack"><b>Tools &amp; methods</b>LLMs · AI agents · prompt engineering · Python · PySpark · Databricks · Delta Lake</div>
+          </article>
+          <article class="work-card">
+            <div class="work-top"><span class="work-num">02 / JPM</span><span class="tag">Financial services · RAG</span></div>
+            <h3>Grounded answers from enterprise data</h3><div class="sub">End-to-end RAG and serverless data workflows</div>
+            <p>Designed a retrieval-augmented generation pipeline on AWS, from document ingestion and embeddings through semantic retrieval and grounded response generation.</p>
+            <ul><li>Added source traceability and evaluated retrieval relevance and answer groundedness.</li><li>Tuned chunking and prompts to improve answer quality and consistency.</li><li>Built serverless processing with Lambda, S3, DynamoDB, and API Gateway, reducing processing time by approximately 40%.</li></ul>
+            <div class="stack"><b>Tools &amp; methods</b>AWS · Python · RAG · Lambda · S3 · DynamoDB · API Gateway · Glue · Airflow</div>
+          </article>
+          <article class="work-card">
+            <div class="work-top"><span class="work-num">03 / OPTUM</span><span class="tag">Healthcare · Data platforms</span></div>
+            <h3>Trusted healthcare data pipelines</h3><div class="sub">Quality, governance, and HIPAA-aligned processing</div>
+            <p>Built cloud data pipelines for claims, clinical, laboratory, and operational data, with a focus on reliable downstream reporting and analytics.</p>
+            <ul><li>Standardized and curated high-volume data with Python, SQL, PySpark, and Spark SQL.</li><li>Automated reconciliation, completeness checks, exception handling, and monitoring.</li><li>Applied RBAC, masking, auditability, and PII/PHI protections aligned with HIPAA requirements.</li></ul>
+            <div class="stack"><b>Tools &amp; methods</b>Python · SQL · PySpark · Spark · Kafka · lakehouse · data quality · governance</div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div><div class="eyebrow">How I work</div><h2>Trust is<br>engineered.</h2></div>
+      <div><p class="about-lead">I bring data engineering discipline to AI: clear inputs, grounded outputs, observable pipelines, and controls that fit the environment.</p><p class="about-copy">Across insurance, financial services, and healthcare, I work at the intersection of data platforms and Generative AI. My focus is making complex workflows useful in practice—while keeping quality, governance, and operational reliability in view.</p>
+        <div class="principles"><div class="principle"><strong>Grounded by data</strong><p>Retrieval, citations, and validation help make AI outputs easier to review.</p></div><div class="principle"><strong>Designed to operate</strong><p>Monitoring, reconciliation, and thoughtful compute choices support dependable pipelines.</p></div><div class="principle"><strong>Governed by design</strong><p>Access controls, lineage, masking, and auditability belong in the architecture.</p></div></div>
+      </div>
+    </div>
+  </section>
+  <div class="wrap">
+    <section id="capabilities">
+      <div class="skills-layout"><div><div class="eyebrow">Capabilities</div><h2>From raw data<br>to useful AI.</h2><p style="color:var(--muted);max-width:330px">A practical toolkit for building, evaluating, and operating data and AI systems.</p></div>
+        <div class="skill-groups">
+          <div class="skill-group"><h3>Generative AI</h3><p>RAG · LLM applications · AI agents · prompt engineering · LLM evaluation · guardrails</p></div>
+          <div class="skill-group"><h3>Data engineering</h3><p>Python · SQL · PySpark · Apache Spark · Spark SQL · batch and incremental pipelines</p></div>
+          <div class="skill-group"><h3>Platforms &amp; orchestration</h3><p>Databricks · Delta Lake · Snowflake · AWS Glue · Lambda · S3 · Athena · Airflow · Kafka</p></div>
+          <div class="skill-group"><h3>Governance &amp; reliability</h3><p>Data quality · lineage · RBAC · PII/PHI protection · masking · monitoring · reconciliation</p></div>
+          <div class="skill-group"><h3>Cloud</h3><p>AWS · Azure</p></div>
+          <div class="skill-group"><h3>Certification</h3><p>AWS Certified Data Engineer – Associate</p></div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <section class="career" id="experience">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">Experience &amp; education</div><h2>Built across<br>regulated domains.</h2></div><p>Data engineering experience spanning modern GenAI applications and mission-critical data platforms.</p></div>
+      <div class="timeline">
+        <article class="role"><time>Jul 2025 — Present</time><div><h3>Gen AI Data Engineer</h3><div class="company">AIG · United States</div></div><p>Building Generative AI and governed data solutions for insurance underwriting, including document extraction, validation, and enterprise data pipelines.</p></article>
+        <article class="role"><time>Mar 2024 — May 2025</time><div><h3>Data Engineer | GenAI (RAG &amp; LLM)</h3><div class="company">JPMorgan Chase &amp; Co. · United States</div></div><p>Delivered AWS-based RAG, LLM, serverless, and data engineering solutions for a regulated financial-services environment.</p></article>
+        <article class="role"><time>Jun 2021 — Jul 2023</time><div><h3>Data Engineer</h3><div class="company">Optum · Hyderabad, India</div></div><p>Built healthcare data pipelines and governed data solutions for claims, clinical, laboratory, and operational datasets.</p></article>
+      </div>
+      <div class="edu"><div class="eyebrow">Education</div><div><h3>Master of Science, Computer Technology</h3><p>Eastern Illinois University · Jan 2024 — May 2025</p></div><div><h3>Master’s Degree, Computer Science</h3><p>Cleveland State University · Aug 2023 — Dec 2023<br><br>Bachelor of Technology, Electrical &amp; Electronics Engineering<br>Avanthi Institute of Engineering &amp; Technology (JNTUH)</p></div></div>
+    </div>
+  </section>
+  <section class="contact" id="contact">
+    <div class="wrap"><div class="contact-box"><div><div class="eyebrow">Open to opportunities</div><h2>Let’s build<br>something useful.</h2><p>Open to AI Engineer, GenAI Data Engineer, and Data Engineer roles. Based in Hyderabad, India; open to relocation.</p></div><div class="contact-links"><a href="mailto:shivakumar.thuppala.tech@gmail.com">Email me ↗</a><a href="https://www.linkedin.com/in/shivakumarthuppala/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a></div></div>
+      <footer><span>© <span id="year">2026</span> Shivakumar Thuppala</span><span class="footer-note">AI Data Engineer · GenAI · RAG · Data Platforms</span></footer>
+    </div>
+  </section>
+</body>
+</html>
